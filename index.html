@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Megha Sethi | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="container navbar" aria-label="Main navigation">
+      <a class="brand" href="#home">Megha Sethi</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container" id="home">
+      <p class="eyebrow">Student · Jaipur, India</p>
+      <h1>Hello, I'm Megha Sethi.</h1>
+      <p class="hero-role">B.Tech CSE (AI &amp; ML) Student · Aspiring Developer</p>
+      <p class="muted">Currently studying at Manipal University Jaipur.</p>
+      <div class="hero-buttons">
+        <a class="button button-primary" href="#projects">View Projects</a>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/meghasethi2006-source" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="mailto:meghasethi2006@gmail.com">Email</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-white" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">01 / About</p>
+        <h2>About Me</h2>
+        <p>I'm a B.Tech Computer Science and Engineering (AI &amp; ML) student at Manipal University Jaipur. I enjoy solving problems and building practical, user-friendly applications.</p>
+        <p>My interests include web development, artificial intelligence, and data structures and algorithms. I work with Python, C++, and JavaScript, and I'm continuously learning new tools and technologies through hands-on projects.</p>
+        <p>I'm currently looking for internship opportunities where I can apply my skills, learn from experienced professionals, and contribute to real-world projects.</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="eyebrow">02 / What I use</p>
+        <h2>Skills</h2>
+        <div class="simple-grid">
+          <article class="simple-card"><h3>Languages</h3><p>HTML · CSS · JavaScript · Python · C · C++</p></article>
+          <article class="simple-card"><h3>Frameworks</h3><p>Bootstrap · Django · jQuery</p></article>
+          <article class="simple-card"><h3>Tools</h3><p>Git · GitHub · VS Code · MySQL</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-tint" id="projects">
+      <div class="container">
+        <p class="eyebrow">03 / Selected work</p>
+        <h2>Projects</h2>
+        <div class="simple-grid">
+          <article class="simple-card"><p class="eyebrow">Machine Learning</p><h3>AI Meeting Summarizer</h3><p>Exploring how meeting notes can become short summaries and clear next steps.</p></article>
+          <article class="simple-card"><p class="eyebrow">Machine Learning</p><h3>Course Recommender</h3><p>A recommendation system concept based on a learner's interests.</p></article>
+          <article class="simple-card"><p class="eyebrow">Web Development</p><h3>Portfolio Website</h3><p>A simple website for sharing my projects, skills, and progress.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <p class="eyebrow">04 / Education</p>
+        <h2>Education</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Year</th><th>Degree</th><th>Institution</th><th>Score</th></tr></thead>
+            <tbody>
+              <tr><td>2024–2028</td><td>B.Tech CSE (AI &amp; ML)</td><td>Manipal University Jaipur</td><td>In progress</td></tr>
+              <tr><td>Completed</td><td>Class XII</td><td>Aravali International School</td><td>82%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section section-white" id="certifications">
+      <div class="container">
+        <p class="eyebrow">05 / Learning</p>
+        <h2>Certifications</h2>
+        <div class="simple-grid">
+          <article class="simple-card"><p class="eyebrow">NPTEL</p><h3>Data Structures &amp; Algorithms</h3></article>
+          <article class="simple-card"><p class="eyebrow">NPTEL</p><h3>Design &amp; Analysis of Algorithms</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow">06 / Say hello</p>
+          <h2>Contact</h2>
+          <p class="muted">Have an idea or a question? Send me a message.</p>
+          <a href="mailto:meghasethi2006@gmail.com">meghasethi2006@gmail.com</a>
+        </div>
+        <form class="contact-form" action="/contact/" method="post">
+          <p class="notice" id="form-notice" aria-live="polite"></p>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" required>
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" required>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <button class="button button-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <a class="brand" href="#home">Megha Sethi</a>
+      <p>© <span id="current-year"></span> Megha Sethi</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

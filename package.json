@@ -1,0 +1,12 @@
+{
+  "name": "megha-portfolio",
+  "version": "1.0.0",
+  "description": "A simple portfolio website with a Node.js and MySQL contact form",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.14.4"
+  }
+}
